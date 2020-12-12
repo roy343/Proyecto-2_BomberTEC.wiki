@@ -1,4 +1,6 @@
 _**Algoritmo genético :**_ Es un arquetipo de algoritmo heurístico, sentado en varios conceptos biológicos, tales como la selección natural, genes hereditarios y mutaciones. Donde este algoritmo se desarrolla de manera paralela a un proceso externo, donde se encapsula en un ciclo de procesos para generar una población base, seleccionar los mejores candidatos de esta, multarlos, invertir sus genes si se da el caso y re-introducirlos, para ver si alcanzan los requerimientos mínimos establecidos.
            ![](https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Evolutionary_algorithm.svg/300px-Evolutionary_algorithm.svg.png)
 
-_**A Star :**_ Algoritmo encargado de encontrar la ruta mas corta a una casilla. Este algoritmo se utiliza en el enemigo, para encontrar casillas seguras, enemigos o power ups. Se divide en dos partes, uno tiene la logica y otro se encarga de calcular el heuristico para el algoritmo.
+_**A Star :**_ Algoritmo encargado de encontrar la ruta mas corta a una casilla. Este algoritmo se utiliza en el enemigo, para encontrar casillas seguras, enemigos o power ups, recibe 5 parametros, el mapa, coordenada _x_ y _y_ del inicio, y las coordenadas _x_ y _y_ del final. Se divide en dos partes, uno tiene la logica y otro se encarga de calcular el heuristico para el algoritmo.
+
+_**Backtracking :**_ Este algoritmo, recibe el mapa, se encarga de encontrar si hay o no campos inaccesibles por el  jugador o enemigos, si se detectan estos campos se retorna _False_ y se crea un nuevo mapa. 
