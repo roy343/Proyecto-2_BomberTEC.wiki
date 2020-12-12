@@ -1,1 +1,1 @@
-![](https://github.com/roy343/Proyecto-2_BomberTEC/blob/main/Diagrama%20de%20clases%202.png)
+1
