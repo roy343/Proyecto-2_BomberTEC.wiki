@@ -1,3 +1,4 @@
 - No se han podido agregar elementos destruibles
 - Los bloques a veces bloquean el paso de los personajes
 - Los bloques a veces se generan sobre los personajes
+- No se reajustan las probabilidades de cada jugador
