@@ -1,1 +1,1 @@
-1
+![](https://github.com/roy343/Proyecto-2_BomberTEC/blob/main/Diagrama_de_clases.png)
